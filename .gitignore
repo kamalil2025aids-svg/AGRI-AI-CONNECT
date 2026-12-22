@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+backend/venv/
+.venv/
+venv/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data & uploads
+backend/instance/
+*.db
+*.sqlite3
+backend/static/uploads/
+
+# Large ML model (>100 MB GitHub limit; regenerate with backend/train_crop_model.py or track with Git LFS)
+backend/ml/crop_classifier.joblib
+
+# Editor / tool metadata
+.kilo/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

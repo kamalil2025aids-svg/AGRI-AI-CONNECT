@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Pineapple",
+    "emoji": "🍍",
+    "category": "Vegetables",
+    "subtext_en": "Fresh Orchard Harvest · Premium",
+    "subtext_hi": "सेब (ताज़ा बागवानी उपज)",
+    "subtext_ta": "ஆப்பிள் (தோட்டத்துப் புதிய பழங்கள்)",
+    "color": "bg-amber-50 hover:bg-amber-100 border-amber-300",
+    "is_custom": true
+  }
+]
